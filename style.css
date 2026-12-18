@@ -9,11 +9,11 @@
 
 /* Menos Grande et Cero dans le d?sert nocturne. */
 .menos-scene{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden;opacity:.62;mask-image:linear-gradient(to right,transparent 0%,#000 38%,#000 100%)}
-.menos-scene svg{position:absolute;right:-5%;bottom:0;width:85%;height:90%}.menos{opacity:.72}.cero-glow{fill:#fff0ee;filter:drop-shadow(0 0 12px #fa4a4a);animation:cero-glow 9s infinite}.cero-beam{fill:none;stroke:#ff7575;stroke-width:7;stroke-linecap:round;filter:drop-shadow(0 0 9px #ff3030);opacity:0;transform-origin:77px 84px;animation:cero-fire 9s infinite}.menos-two .cero-beam,.menos-two .cero-glow{animation-delay:4.5s}@keyframes cero-glow{0%,74%,100%{opacity:.12}78%,84%{opacity:1}90%{opacity:.15}}@keyframes cero-fire{0%,80%,90%,100%{opacity:0;stroke-width:2}82%,86%{opacity:.85;stroke-width:7}88%{opacity:.2;stroke-width:3}}
+.menos-scene svg{position:absolute;right:-5%;bottom:0;width:85%;height:90%}.menos{opacity:.72}.cero-glow{fill:#fff0ee;filter:drop-shadow(0 0 12px #fa4a4a);animation:cero-glow 4.5s infinite}.cero-beam{fill:none;stroke:#ff7575;stroke-width:7;stroke-linecap:round;filter:drop-shadow(0 0 9px #ff3030);opacity:0;transform-origin:77px 84px;animation:cero-fire 4.5s infinite}.menos-two .cero-beam,.menos-two .cero-glow{animation-delay:2.25s}@keyframes cero-glow{0%,74%,100%{opacity:.12}78%,84%{opacity:1}90%{opacity:.15}}@keyframes cero-fire{0%,80%,90%,100%{opacity:0;stroke-width:2}82%,86%{opacity:.85;stroke-width:7}88%{opacity:.2;stroke-width:3}}
 @media(max-width:750px){.menos-scene{opacity:.38;mask-image:linear-gradient(to bottom,transparent 25%,#000 70%)}.menos-scene svg{width:125%;height:55%;right:-30%}}
 @media(prefers-reduced-motion:reduce){.cero-glow,.cero-beam{animation:none}.cero-glow{opacity:.3}.cero-beam{opacity:0}}
 
-.menos-three .cero-beam,.menos-three .cero-glow{animation-delay:7s}.cero-beam{transform-origin:93px 110px}
+.menos-three .cero-beam,.menos-three .cero-glow{animation-delay:3.5s}.cero-beam{transform-origin:93px 110px}
 
 /* El Abandono : pierre froide, traces de sang et absence. */
 :root{--accent:#bc7774;--line:#3a343d}.hero{background:radial-gradient(ellipse at 74% 40%,#282431 0,#15121b 38%,#0b0d13 75%)}.moon{background:radial-gradient(circle at 42% 38%,#f1e9e3,#c2b5ba 64%,#796f80);box-shadow:0 0 90px #b4899740}.art-ring{border-color:#b995a04d}.appearance,.player{background:#17131a}.portrait-art{background:radial-gradient(ellipse at 50% 33%,#918187 0,#443641 36%,#19151c 75%)}.lore{background:radial-gradient(ellipse at 75% 30%,#291d29 0,#0b0d13 65%)}.quote,.story-quote{border-color:var(--accent)}.hero-sub{color:#d8c6c5}.personality-cards article{background:#17131a}.traits{flex-wrap:wrap}
