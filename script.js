@@ -1,4 +1,4 @@
-﻿const art = document.querySelector('.hero-art');
+const art = document.querySelector('.hero-art');
 const moon = document.querySelector('.moon-control');
 if (art && moon) {
   moon.addEventListener('click', () => {
@@ -19,3 +19,21 @@ if (art && moon) {
     });
   }
 }
+
+const menu = document.querySelector('.menu');
+const nav = document.querySelector('#sommaire');
+function toggleMenu(open) {
+  menu.setAttribute('aria-expanded', String(open));
+  menu.textContent = open ? 'Fermer' : 'Menu';
+  nav.classList.toggle('open', open);
+}
+menu.addEventListener('click', () => toggleMenu(!nav.classList.contains('open')));
+document.addEventListener('click', event => {
+  if (event.target !== menu && nav.classList.contains('open')) toggleMenu(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && nav.classList.contains('open')) {
+    toggleMenu(false);
+    menu.focus();
+  }
+});
